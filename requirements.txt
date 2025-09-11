@@ -1,0 +1,4 @@
+playwright==1.55.0 #puedes o no poner la version o alguno mayor igual >=1.55.0, si quieres la mas reciente solamente lo dejas asi
+pytest
+pytest-playwright
+python-dotenv #para consumir variables de entorno
